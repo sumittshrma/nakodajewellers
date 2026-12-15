@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Our Craft — Nakoda Jewellers, Udaipur</title>
+<meta name="description" content="How Nakoda Jewellers works: 916 gold, 92.5 pure silver, hand-finished murtis, pooja articles and gold-polished décor. Mochi Wada Road, Udaipur." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ========== SHARED SVG LIBRARY ========== -->
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+  <defs>
+    <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbeec9"/>
+      <stop offset=".38" stop-color="#d8b177"/>
+      <stop offset=".66" stop-color="#a87c37"/>
+      <stop offset="1" stop-color="#f0d6a0"/>
+    </linearGradient>
+    <linearGradient id="gSilver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".4" stop-color="#d9dee4"/>
+      <stop offset=".7" stop-color="#9aa3ad"/>
+      <stop offset="1" stop-color="#e8edf2"/>
+    </linearGradient>
+
+    <symbol id="sym-kalash" viewBox="0 0 200 240">
+      <g fill="none" stroke="url(#gSilver)" stroke-linecap="round">
+        <circle cx="100" cy="62" r="11.5" stroke-width="1.2" fill="rgba(217,222,228,.06)"/>
+        <path d="M84 96 C79 84 83 74 90 69" stroke-width="1.1"/>
+        <path d="M100 96 V69" stroke-width="1"/>
+        <path d="M116 96 C121 84 117 74 110 69" stroke-width="1.1"/>
+        <ellipse cx="100" cy="100" rx="31" ry="7" stroke-width="1.4"/>
+        <path d="M86 102 L82 120 H118 L114 102" stroke-width="1.3"/>
+        <path d="M82 120 C58 132 54 166 68 186 C79 200 90 204 100 204 C110 204 121 200 132 186 C146 166 142 132 118 120 Z" stroke-width="1.6" fill="rgba(217,222,228,.05)"/>
+        <path d="M64 158 C80 166 120 166 136 158" stroke-width=".9"/>
+        <path d="M67 172 C82 178 118 178 133 172" stroke-width=".7" opacity=".6"/>
+        <ellipse cx="100" cy="204" rx="27" ry="6.5" stroke-width="1.2"/>
+      </g>
+    </symbol>
+
+    <symbol id="sym-thali" viewBox="0 0 220 180">
+      <g fill="none" stroke="url(#gSilver)" stroke-linecap="round">
+        <ellipse cx="110" cy="112" rx="92" ry="30" stroke-width="1.5" fill="rgba(217,222,228,.05)"/>
+        <ellipse cx="110" cy="112" rx="79" ry="24" stroke-width=".9" opacity=".55"/>
+        <ellipse cx="76" cy="104" rx="17" ry="9.5" stroke-width="1.2"/>
+        <ellipse cx="76" cy="103" rx="11" ry="5.5" stroke-width=".7" opacity=".6"/>
+        <ellipse cx="144" cy="104" rx="17" ry="9.5" stroke-width="1.2"/>
+        <ellipse cx="144" cy="103" rx="11" ry="5.5" stroke-width=".7" opacity=".6"/>
+        <ellipse cx="110" cy="92" rx="19" ry="10.5" stroke-width="1.2"/>
+        <ellipse cx="110" cy="91" rx="12" ry="6" stroke-width=".7" opacity=".6"/>
+        <path d="M110 126 l7 6 -7 5 -7 -5 z" stroke-width="1.1" fill="rgba(201,160,99,.12)"/>
+        <path d="M110 118 c3 4 5 6 5 8 a5 5 0 0 1 -10 0 c0 -2 2 -4 5 -8 z" stroke-width=".9" opacity=".8"/>
+        <circle cx="38" cy="104" r="1.6" opacity=".5"/>
+        <circle cx="182" cy="104" r="1.6" opacity=".5"/>
+      </g>
+    </symbol>
+
+    <symbol id="sym-diya" viewBox="0 0 220 190">
+      <g fill="none" stroke="url(#gSilver)" stroke-linecap="round">
+        <path d="M110 26 C122 44 132 54 132 68 A22 22 0 0 1 88 68 C88 54 98 44 110 26 Z" stroke-width="1.3" fill="rgba(201,160,99,.14)"/>
+        <path d="M110 46 C116 56 120 62 120 70 A10 10 0 0 1 100 70 C100 62 104 56 110 46 Z" stroke-width="1" opacity=".8" fill="rgba(242,220,170,.22)"/>
+        <ellipse cx="110" cy="104" rx="64" ry="15" stroke-width="1.4"/>
+        <path d="M46 104 C46 140 74 158 110 158 C146 158 174 140 174 104" stroke-width="1.5" fill="rgba(217,222,228,.05)"/>
+        <path d="M46 104 L22 96 L46 116" stroke-width="1.3" fill="rgba(217,222,228,.04)"/>
+        <ellipse cx="110" cy="104" rx="55" ry="11" stroke-width=".8" opacity=".45"/>
+        <ellipse cx="110" cy="158" rx="22" ry="6" stroke-width="1.1"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ========== PRELOADER ========== -->
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-mark">N</div>
+    <div class="loader-sub">Nakoda Jewellers</div>
+    <div class="loader-bar"></div>
+  </div>
+</div>
+
+<div class="grain"></div>
+<div class="cursor-glow" id="glow"></div>
+
+<!-- ========== LIVE RATES ========== -->
+<div class="ratebar" id="ratebar">
+  <div class="wrap ratebar-inner">
+    <span class="live"><i></i>Live Metal Rates</span>
+    <div class="rates">
+      <span class="rate"><b>24K</b><em data-rate="24">₹8,090</em><small class="flat">—</small></span>
+      <span class="div"></span>
+      <span class="rate"><b>22K</b><em data-rate="22">₹7,420</em><small class="flat">—</small></span>
+      <span class="div"></span>
+      <span class="rate"><b>18K</b><em data-rate="18">₹6,070</em><small class="flat">—</small></span>
+    </div>
+    <span class="rate-note">Per gram · Udaipur</span>
+  </div>
+</div>
+
+<!-- ========== NAV ========== -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="brand" aria-label="Nakoda Jewellers home">
+      <b>NAKODA</b>
+      <span>Jewellers · Udaipur</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html#collections">Collections</a>
+      <a href="index.html#signature">Silver Room</a>
+      <a href="craft.html">Our Craft</a>
+      <a href="index.html#visit">Visit</a>
+    </nav>
+
+    <a href="tel:+918503818385" class="btn nav-cta">Call the Store</a>
+
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <i></i><i></i>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu">
+  <a href="index.html#collections">Collections</a>
+  <a href="index.html#signature">Silver Room</a>
+  <a href="craft.html">Our Craft</a>
+  <a href="index.html#visit">Visit</a>
+  <div class="menu-note">Mochi Wada Rd · Udaipur</div>
+</div>
+
+<a class="call-fab" href="tel:+918503818385" aria-label="Call Nakoda Jewellers">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6.5 3.5h2.2l1.5 4-1.9 1.4a12 12 0 0 0 5.3 5.3l1.4-1.9 4 1.5v2.2a2.5 2.5 0 0 1-2.7 2.5A16.5 16.5 0 0 1 4 6.2 2.5 2.5 0 0 1 6.5 3.5z"/></svg>
+</a>
+
+<main>
+
+  <!-- ========== HERO ========== -->
+  <section class="craft-hero">
+    <div class="wrap">
+      <div class="eyebrow reveal">Udaipur, Rajasthan — Mochi Wada Road</div>
+
+      <div class="lede-row">
+        <h1 class="reveal" style="--d:.08s">Purity, checked<br><em>piece by piece</em></h1>
+        <p class="reveal" style="--d:.16s">
+          Nakoda Jewellers is a destination for premium gold and 92.5 pure silver —
+          jewellery, idols and pooja articles, gifting and gold-polished décor.
+          Everything on the shelf is weighed, checked and finished by hand before
+          it earns a place there.
+        </p>
+      </div>
+
+      <div class="hero-meta reveal" style="--d:.24s;margin-top:2.8rem">
+        <div><strong>916</strong><span>Hallmarked Gold</span></div>
+        <div><strong>92.5</strong><span>Pure Silver</span></div>
+        <div><strong>1</strong><span>Showroom · Udaipur</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SILVER ROOM ========== -->
+  <section class="section">
+    <div class="wrap sig-grid">
+      <div class="craft-visual reveal">
+        <span class="tag">92.5 Silver</span>
+        <svg class="art" viewBox="0 0 200 240"><use href="#sym-kalash"/></svg>
+      </div>
+
+      <div class="sig-copy">
+        <div class="eyebrow reveal">The Silver Room</div>
+        <h2 class="reveal" style="--d:.08s">A murti should<br>be as honest as<br>the <em>prayer</em></h2>
+        <p class="reveal" style="--d:.14s">
+          Silver is the part of the shop people ask the most questions about — how
+          pure is it, how is it finished, will it sit level on the mandir shelf.
+          So we answer those questions at the counter, with a scale.
+        </p>
+        <p class="reveal" style="--d:.18s">
+          Our murtis, kalash, thali sets and diyas are cast in 92.5 sterling silver,
+          then chased and polished by hand. No plating sold as solid, no weight
+          hidden in the base.
+        </p>
+        <ul class="sig-list reveal" style="--d:.24s">
+          <li>92.5 sterling silver, weighed in front of you</li>
+          <li>Hand-chased detailing and a hand-polished finish</li>
+          <li>Gift-boxed, with gold-polished décor on request</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHAT WE MAKE ========== -->
+  <section class="section" style="border-top:1px solid var(--line-soft)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow reveal">What We Make</div>
+          <h2 class="reveal" style="--d:.08s">Four things,<br>done <em>properly</em></h2>
+        </div>
+        <p class="reveal" style="--d:.14s">
+          Jewellery, devotion, gifting and décor — the same bench, the same
+          standard of finish.
+        </p>
+      </div>
+
+      <div class="process-grid">
+        <div class="step reveal" style="--d:.04s">
+          <b>GOLD</b>
+          <h4>916 Jewellery</h4>
+          <p>Necklaces, bangles, earrings and bridal sets in hallmarked 22k gold — traditional forms, finished clean.</p>
+        </div>
+        <div class="step reveal" style="--d:.1s">
+          <b>SILVER</b>
+          <h4>Murtis &amp; Idols</h4>
+          <p>Ganesh, Lakshmi and kalash in 92.5 silver, in sizes from a shelf piece to a mandap centrepiece.</p>
+        </div>
+        <div class="step reveal" style="--d:.16s">
+          <b>POOJA</b>
+          <h4>Pooja Articles</h4>
+          <p>Thali sets, deepak diyas, kalash and stands — weighted so they do not tip, polished so they stay bright.</p>
+        </div>
+        <div class="step reveal" style="--d:.22s">
+          <b>GIFTS</b>
+          <h4>Gifting &amp; Décor</h4>
+          <p>Gold-polished décor, silver gift pieces and boxed sets for weddings, housewarmings and Diwali.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROCESS ========== -->
+  <section class="section" style="border-top:1px solid var(--line-soft);background:#0b0b0f">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow reveal">On the Bench</div>
+          <h2 class="reveal" style="--d:.08s">Four stages,<br>one <em>standard</em></h2>
+        </div>
+        <p class="reveal" style="--d:.14s">
+          How a silver murti or a pooja article gets from a drawing
+          to the shelf.
+        </p>
+      </div>
+
+      <div class="process-grid">
+        <div class="step reveal" style="--d:.04s">
+          <b>01 — DESIGN</b>
+          <h4>Drawn</h4>
+          <p>The form is settled on paper first — proportion, posture, the size it needs to be on a real shelf.</p>
+        </div>
+        <div class="step reveal" style="--d:.1s">
+          <b>02 — CAST</b>
+          <h4>Cast</h4>
+          <p>92.5 silver is melted, poured and cast to the drawing, then weighed to check it matches the plan.</p>
+        </div>
+        <div class="step reveal" style="--d:.16s">
+          <b>03 — CHASE</b>
+          <h4>Chiselled</h4>
+          <p>Detailing — ornaments, folds, the face — is chased in by hand, one tool mark at a time.</p>
+        </div>
+        <div class="step reveal" style="--d:.22s">
+          <b>04 — FINISH</b>
+          <h4>Polished</h4>
+          <p>Hand-polished, checked on the scale, and looked over twice before it is boxed or shelved.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PULL QUOTE ========== -->
+  <section class="pull">
+    <div class="wrap">
+      <blockquote class="reveal">“Craftsmanship where purity truly matters.”</blockquote>
+      <cite class="reveal" style="--d:.14s">Nakoda Jewellers <span>· Udaipur</span></cite>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="section" style="text-align:center">
+    <div class="wrap">
+      <div class="eyebrow reveal" style="justify-content:center">Visit the Showroom</div>
+      <h2 class="reveal" style="--d:.08s;font-family:var(--serif);font-weight:300;font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.04;margin:1.4rem auto 1.2rem;max-width:20ch">
+        Mochi Wada Road,<br><em>old city Udaipur</em>
+      </h2>
+      <p class="reveal" style="--d:.14s;color:var(--cream-dim);max-width:46ch;margin:0 auto 1.2rem;font-size:.93rem;line-height:1.9">
+        150, Mochi Wada Rd, Teliwara, Bohrwadi, Udaipur 313001 — a short walk
+        from Jagdish Temple. Closes 7:30 PM.
+      </p>
+      <div class="reveal" style="--d:.2s;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <a href="tel:+918503818385" class="btn btn-gold">Call 085038 18385</a>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=Nakoda+Jewellers+Mochi+Wada+Rd+Udaipur" target="_blank" rel="noopener" class="btn">Get Directions</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="brand"><b>NAKODA</b><span>Jewellers · Udaipur</span></a>
+        <p>150, Mochi Wada Rd, Teliwara,<br>Bohrwadi, Udaipur,<br>Rajasthan 313001<br><br>
+          <a href="tel:+918503818385" class="foot-phone">085038 18385</a><br>
+          Closes 7:30 PM</p>
+        <div class="socials">
+          <a href="https://www.google.com/maps/search/?api=1&query=Nakoda+Jewellers+Mochi+Wada+Rd+Udaipur" target="_blank" rel="noopener" aria-label="Google Maps listing">
+            <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          </a>
+          <a href="tel:+918503818385" aria-label="Call the store">
+            <svg viewBox="0 0 24 24"><path d="M6.5 3.5h2.2l1.5 4-1.9 1.4a12 12 0 0 0 5.3 5.3l1.4-1.9 4 1.5v2.2a2.5 2.5 0 0 1-2.7 2.5A16.5 16.5 0 0 1 4 6.2 2.5 2.5 0 0 1 6.5 3.5z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="foot-col">
+        <h5>Shop</h5>
+        <a href="index.html#collections">Gold Jewellery</a>
+        <a href="index.html#products">Silver Murtis &amp; Idols</a>
+        <a href="index.html#products">Pooja Articles</a>
+        <a href="index.html#products">Gifting &amp; Décor</a>
+      </div>
+
+      <div class="foot-col">
+        <h5>The House</h5>
+        <a href="craft.html">Our Craft</a>
+        <a href="index.html#signature">Silver Room</a>
+        <a href="index.html#visit">Visit the Store</a>
+        <a href="index.html#contact">Enquiries</a>
+      </div>
+
+      <div class="foot-col">
+        <h5>Client Care</h5>
+        <a href="tel:+918503818385">Bespoke Orders</a>
+        <a href="tel:+918503818385">Gold &amp; Silver Exchange</a>
+        <a href="index.html#visit">Directions</a>
+        <a href="tel:+918503818385">Gift Wrapping</a>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© 2026 Nakoda Jewellers · Udaipur, Rajasthan</span>
+      <span>916 Gold · 92.5 Silver · Purity you can trust</span>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
